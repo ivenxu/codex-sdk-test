@@ -1,0 +1,26 @@
+{
+  "name": "codex-tui",
+  "version": "0.1.0",
+  "description": "A TUI chat agent powered by @openai/codex-sdk",
+  "type": "module",
+  "bin": {
+    "codex-tui": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.tsx",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@inkjs/ui": "^2.0.0",
+    "@openai/codex-sdk": "^0.140.0",
+    "ink": "^5.0.0",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/react": "^18.2.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
